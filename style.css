@@ -6,6 +6,7 @@
     flex-wrap: wrap;
     gap: 20px;
     justify-content: space-around;
+    margin-top: 40px;
 
     
     
@@ -16,6 +17,7 @@
     height: 320px;
     width: 272px;
     background-color: green;
+    
     
  
   
